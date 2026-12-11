@@ -1,6 +1,6 @@
 <?php
 $teamMembers = [
-    ['name' => 'Vikas Giri', 'role' => 'Chief Executive Officer (CEO)', 'image' => 'img/team-member-1.png', 'description' => 'Leading company strategy, client partnerships, and business growth.'],
+    ['name' => 'Vikas Giri', 'role' => 'Chief Executive Officer (CEO)', 'image' => 'img/vikas-giri.jpeg', 'description' => 'Leading company strategy, client partnerships, and business growth.'],
     ['name' => 'Manjari Gautam', 'role' => 'Chief Technology Officer (CTO)', 'image' => 'img/manjari-gautam.jpeg', 'description' => '', 'linkedin' => 'https://www.linkedin.com/in/manjarigautam/'],
     ['name' => 'RK Sureria', 'role' => 'Full Stack Developer', 'image' => 'img/rk-sureria.png', 'description' => 'Building dependable web applications, APIs, and connected digital experiences.'],
     ['name' => 'Aditya', 'role' => 'UI/UX Designer', 'image' => 'img/aditya-ui-ux-designer.jpeg', 'description' => 'Crafting intuitive user interfaces and modern visual design systems.'],
